@@ -1,0 +1,1 @@
+If u want dragon lore click open browser
